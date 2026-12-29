@@ -1,7 +1,7 @@
 # PCAI can't mount volumes, so the chat templates are baked in. Details: README.
 #
 # vLLM v0.34.0 (commit 62d4bc3c7e33), pinned by digest.
-FROM vllm/vllm-openai:v0.34.0@sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1
+FROM vllm/vllm-openai:v0.36.0@sha256:690e6f539ad5745f0637f6eb0aff180733778e80c3a15fbed66952b131456aa2
 
 # jq for the pcai-inference chart's pre-start init scripts: the storage check and
 # file staging run in this image as POSIX sh + jq (no Python in the chart).
